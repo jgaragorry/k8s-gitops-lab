@@ -1005,7 +1005,7 @@ Producción - Checklist:
 
 ## 📞 Contacto & Soporte
 
-### Cloud Architect - Juan Garagorry
+### Cloud Architect - Jose Garagorry
 
 **Canales de Contacto:**
 
