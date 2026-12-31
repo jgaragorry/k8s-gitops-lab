@@ -378,7 +378,6 @@ Nuevos Dev → git clone → bash provision.sh → Entorno completo listo
 | 💼 LinkedIn | https://www.linkedin.com/in/jgaragorry | Activo | 24h |
 | 💻 GitHub | https://github.com/jgaragorry/ | Activo | 48h |
 | 🌐 Website | https://geekmonkeytech.com/ | Disponible | On-demand |
-| 📱 WhatsApp | +56 956744034 | Urgencias | 1h |
 
 #### 🎓 Servicios Disponibles
 
@@ -530,7 +529,6 @@ Cloud Architecture | DevOps | Kubernetes | SRE
 LinkedIn: https://www.linkedin.com/in/jgaragorry 
 GitHub: https://github.com/jgaragorry/ 
 Website: https://geekmonkeytech.com/ 
-WhatsApp: +56 956744034  
 Repository: https://github.com/jgaragorry/k8s-gitops-lab
 
 ---

@@ -1014,7 +1014,6 @@ Producción - Checklist:
 | 💼 LinkedIn | https://www.linkedin.com/in/jgaragorry | ✅ Disponible |
 | 💻 GitHub | https://github.com/jgaragorry/ | ✅ Activo |
 | 🌐 Website | https://geekmonkeytech.com/ | ✅ Disponible |
-| 📱 WhatsApp | +56 956744034 | ✅ Disponible |
 
 **Para problemas con este runbook:**
 
